@@ -68,7 +68,7 @@ A neuron computes `tanh(x1*w1 + x2*w2 + b)`. Built out of `Value`s, the whole ne
 
 ![Computation graph of the MLP loss](images/MLP_graph.svg)
 
-Training is plain gradient descent:
+Training the model:
 
 ```python
 for k in range(20):
