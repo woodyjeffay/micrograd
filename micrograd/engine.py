@@ -67,8 +67,14 @@ class Value:
     def __sub__(self, other):  # self - other
         return self + (-other)
 
+    def __rsub__(self, other):  # other - self
+        return other + (-self)
+
     def __truediv__(self, other):  # self / other
         return self * other**-1
+
+    def __rtruediv__(self, other):  # other / self
+        return other * self**-1
 
     def tanh(self):
         x = self.data
@@ -87,7 +93,7 @@ class Value:
         out = Value(math.exp(x), (self,), "exp")
 
         def _backward():
-            self.grad = out.data * out.grad
+            self.grad += out.data * out.grad
 
         out._backward = _backward
 

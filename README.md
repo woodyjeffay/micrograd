@@ -85,7 +85,7 @@ for k in range(20):
 
 ## Supported operations
 
-`Value` supports `+`, `-`, `*`, `/`, `**` (int/float exponents), unary `-`, `tanh()` and `exp()`, with the reflected versions (`2 * v`, `1 + v`) too.
+`Value` supports `+`, `-`, `*`, `/`, `**` (int/float exponents), unary `-`, `tanh()` and `exp()`, with the reflected versions (`2 * v`, `1 + v`, `1 - v`, `1 / v`) too.
 
 ## Credits
 
