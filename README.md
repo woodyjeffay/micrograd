@@ -89,4 +89,4 @@ for k in range(20):
 
 ## Credits
 
-Based on Andrej Karpathy's [micrograd](https://github.com/karpathy/micrograd) and his lecture *The spelled-out intro to neural networks and backpropagation*.
+Based on Andrej Karpathy's [micrograd](https://github.com/karpathy/micrograd) and [this](https://www.youtube.com/watch?v=VMj-3S1tku0) video.
