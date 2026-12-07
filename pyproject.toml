@@ -1,0 +1,12 @@
+[project]
+name = "micrograd"
+version = "0.1.0"
+description = "A tiny scalar-valued autograd engine and neural net library, built while following Andrej Karpathy's micrograd lecture."
+requires-python = ">=3.10"
+dependencies = ["graphviz", "numpy", "matplotlib"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
