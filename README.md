@@ -1,8 +1,8 @@
 # micrograd
 
-A tiny scalar-valued autograd engine and a small neural network library built on top of it, written while following Andrej Karpathy's micrograd lecture.
+A tiny scalar-valued autograd engine and a small neural network built from it, following Andrej Karpathy's micrograd lecture.
 
-Every number is wrapped in a `Value` object that remembers how it was produced. Calling `.backward()` on the final output walks that expression graph in reverse topological order and applies the chain rule. Every node then holds the gradient of the output with respect to itself. That is backpropagation, the same algorithm deep learning libraries use, just on single scalars instead of tensors.
+Every number is wrapped in a `Value` object that remembers how it was produced. Calling `.backward()` on the final output walks that expression graph in reverse topological order and applies the chain rule. Every node then holds the gradient of the output with respect to itself. This is backpropagation.
 
 ## Project layout
 
